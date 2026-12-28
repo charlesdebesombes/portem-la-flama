@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portem la Flama</title>
+<meta name="claude:search" content="Site d’un pèlerinage catholique à pied en Pays catalan, de Pézilla-la-Rivière à la cathédrale d’Elne. On y découvre le parcours sur une carte schématique, le programme des deux jours, les infos pratiques avec une liste d’équipement à cocher, et comment s’inscrire. Allure d’affiche : ciel bleu, cathédrale d’Elne devant le Canigou enneigé, grand titre en petites capitales. Site d’événement, page de pèlerinage dans l’esprit de Chartres.">
+<meta name="description" content="Pèlerinage catholique à pied de Pézilla-la-Rivière à la cathédrale d’Elne, les 17 et 18 avril 2027. Parcours, programme, infos pratiques et inscriptions.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Portem la Flama, pèlerinage vers la cathédrale d’Elne">
+<meta property="og:description" content="Deux jours à pied en Pays catalan, les 17 et 18 avril 2027.">
+<meta property="og:image" content="https://portem-la-flama.fr/img/partage.jpg">
+<meta property="og:url" content="https://portem-la-flama.fr/">
+<meta name="theme-color" content="#01366f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2301366f'/%3E%3Cg transform='translate(12.8 6.4) scale(1.6)'%3E%3Cpath fill='%23f6eddc' fill-rule='evenodd' d='M12 1.5C13.2 6.2 19.6 10.4 20.6 17.6C21.6 24.6 17.4 30.5 12 30.5C6.6 30.5 3 26 3.2 20.6C3.4 16.6 5.6 13.4 8 11.2C8 14.2 9 16.4 10.8 17.6C10 12 10.6 6.4 12 1.5ZM12.6 15.6C15.4 18.4 16.8 21.2 16.2 24.4C15.7 27 14 28.6 12 28.6C9.8 28.6 8.4 26.9 8.6 24.8C8.8 22.8 10.4 21.6 11.4 19.8C12 18.6 12.5 17.2 12.6 15.6Z'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Cormorant+SC:wght@700&family=Fira+Sans:wght@400;500;600&display=swap">
+<style>
+/* Ciel d'Elne : bleu du jour (dominant), blanc de neige (fond), or de la flamme (accent). La nuit, le même ciel au crépuscule. */
+:root{color-scheme:light dark;--bg:light-dark(#fdfbf7,#0b1830);--ink:light-dark(#13294b,#efe6d3);--mute:light-dark(#4f5d74,#b3ad9f);--line:light-dark(#e3dccf,#22355a);--rub:light-dark(#94591a,#eab067);--flame:#e8a04a;--cream:#f6eddc;--deep:light-dark(#0b4485,#10284a);--sky:linear-gradient(#01366f,#02498a 37%,#1662a9 74%,#2f7cc1);--seam:#2f7cc1;--hero:url(img/elne-jour.jpg);--hero-pos:22% 4%;--serif:"Cormorant Garamond",Garamond,"Times New Roman",serif;--sans:"Fira Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark;--sky:linear-gradient(#01273f,#1b3b50 35%,#586069 70%,#8d7870);--seam:#8d7870;--hero:url(img/elne-soir.jpg);--hero-pos:22% 24%}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--sky:linear-gradient(#01273f,#1b3b50 35%,#586069 70%,#8d7870);--seam:#8d7870;--hero:url(img/elne-soir.jpg);--hero-pos:22% 24%}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.62 var(--sans);font-variant-numeric:lining-nums;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.05;margin:0}
+h2{font-size:clamp(38px,5vw,52px);margin-bottom:18px}h3{font-size:25px}
+p{margin:0 0 1em}a{color:inherit;text-underline-offset:3px}img{max-width:100%;display:block}
+.band{padding-block:clamp(60px,8vw,112px);padding-inline:max(5vw,16px)}.wrap{max-width:1180px;margin-inline:auto}
+.ca{font:italic 600 22px/1.2 var(--serif);color:var(--rub);margin:0 0 4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;font:600 16px/1 var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer}
+.scroll{overflow-x:auto}.scroll a{flex:none}:focus-visible{outline:3px solid var(--flame);outline-offset:3px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="fl" viewBox="0 0 24 32"><path fill-rule="evenodd" d="M12 1.5C13.2 6.2 19.6 10.4 20.6 17.6C21.6 24.6 17.4 30.5 12 30.5C6.6 30.5 3 26 3.2 20.6C3.4 16.6 5.6 13.4 8 11.2C8 14.2 9 16.4 10.8 17.6C10 12 10.6 6.4 12 1.5ZM12.6 15.6C15.4 18.4 16.8 21.2 16.2 24.4C15.7 27 14 28.6 12 28.6C9.8 28.6 8.4 26.9 8.6 24.8C8.8 22.8 10.4 21.6 11.4 19.8C12 18.6 12.5 17.2 12.6 15.6Z"/></symbol>
+  <symbol id="ban" viewBox="0 0 100 192">
+    <rect x="2" y="6" width="96" height="5" rx="2.5" fill="var(--pole)"/>
+    <circle cx="4" cy="8.5" r="4.5" fill="var(--flame)"/><circle cx="96" cy="8.5" r="4.5" fill="var(--flame)"/>
+    <path d="M12 11H88V160L75.3 178L62.7 160L50 178L37.3 160L24.7 178L12 160Z" fill="#a8372a"/>
+    <path d="M62 11H88V160L75.3 178L62.7 160Z" fill="#000" opacity=".14"/>
+    <path d="M19 18h5v136h-5zM76 18h5v136h-5z" fill="var(--flame)"/>
+    <path d="M46 30h8v15h15v8H54v33h-8V53H31v-8h15z" fill="var(--flame)"/>
+  </symbol>
+</svg>
+
+<style>
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:var(--seam);color:var(--cream)}
+.hero-top{background:var(--sky)}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px;padding:14px max(5vw,16px) 0}
+.brand{display:inline-flex;align-items:center;gap:10px;color:var(--cream);text-decoration:none;font:700 23px/1 "Cormorant SC",var(--serif);min-height:44px}
+.brand svg{width:17px;height:23px;fill:var(--flame)}
+.links{display:flex;gap:26px;margin-left:auto}
+.links a{color:var(--cream);text-decoration:none;font-weight:500;font-size:15px;padding:12px 0;white-space:nowrap}
+.links a:hover{text-decoration:underline;text-decoration-color:var(--flame)}
+.nav .btn{min-height:44px;padding:0 18px;font-size:15px;background:var(--cream);color:#0b3263}
+@media (max-width:860px){.nav .btn{margin-left:auto}.links{order:3;flex-basis:100%;margin:0;gap:22px;scrollbar-width:none}}
+@media (max-width:480px){.links .long{display:none}}
+.hero-text{text-align:center;padding:clamp(10px,3vh,44px) max(5vw,16px) clamp(26px,4.5vh,52px)}
+.hero-text>svg{display:block;width:clamp(30px,3.4vw,42px);height:auto;aspect-ratio:24/32;fill:var(--cream);margin:0 auto 12px}
+.hero h1{font:700 clamp(60px,min(10.5vw,15vh),126px)/.9 "Cormorant SC",var(--serif);letter-spacing:.01em}
+@media (max-width:899px){.hero h1 span{display:block}}
+.hero .sub{font-weight:500;font-size:clamp(18px,2.2vw,25px);line-height:1.3;margin:16px auto 4px;max-width:30em}
+.hero .date{font:700 clamp(32px,min(4.6vw,6.4vh),56px)/1.1 var(--serif);font-variant-numeric:lining-nums;margin:0 0 10px}
+.hero .route{font-size:16px;opacity:.92;margin:0 auto 22px;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.b-flame{background:var(--flame);color:#211505}.b-flame:hover{background:#f1b062}
+.b-ghost{border-color:rgba(246,237,220,.75);color:var(--cream)}.b-ghost:hover{background:rgba(246,237,220,.12)}
+.hero-img{flex:1 0 auto;min-height:clamp(260px,40vw,720px);position:relative}
+.hero-img::before{content:"";position:absolute;inset:0;background:var(--hero) var(--hero-pos)/cover no-repeat;-webkit-mask-image:linear-gradient(transparent,rgba(0,0,0,.55) 9%,#000 20%);mask-image:linear-gradient(transparent,rgba(0,0,0,.55) 9%,#000 20%)}
+</style>
+<header class="hero" id="haut">
+  <div class="hero-top">
+  <nav class="nav" aria-label="Navigation principale">
+    <a class="brand" href="#haut"><svg aria-hidden="true"><use href="#fl"/></svg><span>Portem la Flama</span></a>
+    <div class="links scroll">
+      <a href="#pelerinage">Pèlerinage</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#programme">Programme</a>
+      <a href="#infos">Infos<span class="long"> pratiques</span></a>
+    </div>
+    <a class="btn" href="#inscriptions">Inscriptions</a>
+  </nav>
+  <div class="hero-text">
+    <svg aria-hidden="true"><use href="#fl"/></svg>
+    <h1><span>Portem</span> <span>la Flama</span></h1>
+    <p class="sub">Pèlerinage catholique vers la cathédrale d’Elne</p>
+    <p class="date"><time datetime="2027-04-17">17</time> – <time datetime="2027-04-18">18 avril 2027</time></p>
+    <p class="route">Deux jours à pied, de Pézilla-la-Rivière à Elne, avec une nuit à Passa.</p>
+    <div class="cta">
+      <a class="btn b-flame" href="#inscriptions">Inscriptions</a>
+      <a class="btn b-ghost" href="#parcours">Voir le parcours</a>
+    </div>
+  </div>
+  </div>
+  <div class="hero-img" role="img" aria-label="La cathédrale d’Elne et ses deux tours au-dessus de la vieille ville, devant le massif enneigé du Canigou."></div>
+</header>
+
+<main>
+
+<style>
+.intro{padding-bottom:clamp(28px,3vw,44px)}
+.intro .grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(36px,6vw,96px);align-items:center}
+@media (max-width:820px){.intro .grid{grid-template-columns:minmax(0,1fr)}}
+.lead{font:500 clamp(26px,2.7vw,32px)/1.25 var(--serif);margin-bottom:.8em}
+.intro .txt p{max-width:36em}
+.arch{margin:0;padding:10px;border:1.5px solid var(--flame);border-radius:1000px 1000px 10px 10px;width:min(100%,420px);justify-self:center}
+.arch img{width:100%;height:auto;aspect-ratio:600/718;object-fit:cover;border-radius:1000px 1000px 4px 4px}
+</style>
+<section class="band intro" id="pelerinage">
+  <div class="wrap grid">
+    <div class="txt">
+      <p class="ca" lang="ca">La flama</p>
+      <h2>Portons la flamme</h2>
+      <p class="lead"><i lang="ca">Portem la flama</i>, c’est du catalan&nbsp;: «&nbsp;portons la flamme&nbsp;».</p>
+      <p>Chaque année, à la Saint-Jean, la Flama del Canigó passe de village en village dans tout le Pays catalan. Nous voulons porter celle de la foi, à pied, jusqu’à la cathédrale d’Elne, la première du diocèse.</p>
+      <p>C’est un pèlerinage catholique traditionnel, dans l’esprit de Chartres&nbsp;: on marche en chapitres, on prie, on chante, on dort sous la tente et l’on finit par la messe du dimanche. Il est pensé d’abord pour les familles, enfants compris.</p>
+    </div>
+    <figure class="arch">
+      <img src="img/pelerins.jpg" width="600" height="718" loading="lazy" alt="Illustration : des familles marchent avec des bannières entre les vignes, vers Elne et le Canigou.">
+    </figure>
+  </div>
+</section>
+
+<style>
+.parcours{--land:light-dark(#f1e9da,#13253f);--hill:light-dark(#e2d4bb,#1a3152);--mtn:light-dark(#cad6e5,#29436a);--snow:light-dark(#fff,#e3e9f1);--sea:light-dark(#2f7cc1,#0d3769);--river:light-dark(#5c96ce,#4d89c7);--route:light-dark(#b0621c,#eaa95a)}
+.parcours .lede{max-width:40em;font-size:18px}
+.route-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start;margin-top:40px}
+@media (max-width:900px){.route-grid{grid-template-columns:minmax(0,1fr)}}
+.map{margin:0}
+.mapbox{position:relative;aspect-ratio:393/267;border-radius:18px;overflow:hidden;background:var(--land)}
+.mapbox svg{position:absolute;inset:0;width:100%;height:100%}
+.mapbox .l{position:absolute;white-space:nowrap;font:600 15px/1.2 var(--sans);color:var(--ink);text-shadow:0 0 3px var(--land),0 0 6px var(--land),0 0 10px var(--land);transform:translate(-50%,10px)}
+.mapbox .g{font:italic 600 16px/1 var(--serif);color:var(--mute)}
+.mapbox .d{font:italic 600 17px/1 var(--serif);color:var(--route)}
+.mapbox .s{font-size:13px;font-weight:500;color:var(--mute)}
+.mapbox .r{transform:translate(12px,-50%)}.mapbox .c{transform:translate(-50%,-50%)}.mapbox .a{transform:translate(-50%,-115%)}.mapbox .lf{transform:translate(calc(-100% - 12px),-50%)}
+.mapbox .v{writing-mode:vertical-rl;color:#fff;text-shadow:none;opacity:.85}
+.map figcaption{font-size:14px;color:var(--mute);margin-top:10px}
+.stations{list-style:none;margin:0;padding:0;display:grid;gap:28px}
+.stations li{display:grid;grid-template-columns:26px minmax(0,1fr);column-gap:16px}
+.stations li>svg{grid-row:span 3;width:20px;height:27px;fill:var(--flame);margin-top:2px}
+.stations li>:not(svg){grid-column:2}
+.stations .when{font:italic 600 19px/1.2 var(--serif);color:var(--rub);margin:0}
+.stations h3{font-size:28px;margin:2px 0 6px}
+.stations p:last-child{margin:0}
+.parcours .note{margin:40px 0 0;padding-top:18px;border-top:1px solid var(--line);color:var(--mute);max-width:52em}
+</style>
+<section class="band parcours" id="parcours">
+  <div class="wrap">
+    <p class="ca" lang="ca">El camí</p>
+    <h2>Le parcours</h2>
+    <p class="lede">On part de la vallée de la Têt, on passe la nuit au pied des Aspres, puis on traverse la plaine du Roussillon jusqu’à Elne&nbsp;: environ 45&nbsp;km en deux étapes.</p>
+    <div class="route-grid">
+      <figure class="map">
+        <div class="mapbox">
+          <svg viewBox="0 0 393 267" aria-hidden="true" focusable="false">
+            <rect width="393" height="267" fill="var(--land)"/>
+            <path d="M344 0C341 30 339 60 340 92C341 128 339 168 345 211L352 267H393V0Z" fill="var(--sea)"/>
+            <path d="M359 64q6-4 12 0t12 0M361 214q6-4 12 0t12 0" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M0 205V120L12 108L22 114L40 86L50 97L58 92L74 110L92 118L112 140L136 166L152 192Q110 204 0 205Z" fill="var(--mtn)"/>
+            <path d="M31 100L40 86L50 97L45.5 96L42 100.5L37.5 96.5ZM8 112L12 108L17.5 111.3L13.5 112.5ZM54.5 95L58 92L64.5 99.7L60 98.5Z" fill="var(--snow)"/>
+            <path d="M0 267V214C30 200 70 196 104 199C130 201 150 209 170 219C196 231 222 240 252 244C282 248 318 244 352 250V267Z" fill="var(--hill)"/>
+            <path d="M0 70C30 60 46 56 60.6 55.6C88 55 108 60 124.5 60C135 60 140 57.5 147 55.6C175 50 200 43 221 39C260 32 300 27 342 25" fill="none" stroke="var(--river)" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M262 226H312M262 222V230M312 222V230" fill="none" stroke="var(--ink)" stroke-width="1.6"/>
+            <circle cx="225.7" cy="46" r="3.6" fill="var(--mute)"/>
+            <path d="M124 48.8C138 80 104 110 112 135C118 160 138 180 154.5 186.3C188 206 252 200 288 155.7" fill="none" stroke="var(--land)" stroke-width="8" stroke-linecap="round" opacity=".8"/>
+            <path d="M124 48.8C138 80 104 110 112 135C118 160 138 180 154.5 186.3C188 206 252 200 288 155.7" fill="none" stroke="var(--route)" stroke-width="3.6" stroke-linecap="round" stroke-dasharray=".1 8"/>
+            <use href="#fl" x="117" y="29.8" width="14" height="19" fill="var(--route)"/>
+            <use href="#fl" x="147.5" y="167.3" width="14" height="19" fill="var(--route)"/>
+            <use href="#fl" x="281" y="136.7" width="14" height="19" fill="var(--route)"/>
+          </svg>
+          <span class="l a" style="left:31.55%;top:11.2%">Pézilla-la-Rivière</span>
+          <span class="l" style="left:39.31%;top:69.78%">Passa</span>
+          <span class="l r" style="left:74%;top:54.5%">Elne</span>
+          <span class="l s r" style="left:57.43%;top:17.23%">Perpignan</span>
+          <span class="l g c" style="left:11.5%;top:56%">Canigou</span>
+          <span class="l g a" style="left:40.7%;top:19.8%">la Têt</span>
+          <span class="l g c v" style="left:94.4%;top:50%">Méditerranée</span>
+          <span class="l d r" style="left:28.5%;top:50.6%">samedi</span>
+          <span class="l d" style="left:56.06%;top:73.03%">dimanche</span>
+          <span class="l s" style="left:73.03%;top:84.64%">5 km</span>
+        </div>
+        <figcaption>Schéma du parcours. La trace détaillée, avec les haltes et les distances exactes, sera publiée au printemps.</figcaption>
+      </figure>
+      <ol class="stations">
+        <li>
+          <svg aria-hidden="true"><use href="#fl"/></svg>
+          <p class="when">Samedi matin</p>
+          <h3>Pézilla-la-Rivière</h3>
+          <p>Rassemblement et envoi des pèlerins, puis départ de la colonne.</p>
+        </li>
+        <li>
+          <svg aria-hidden="true"><use href="#fl"/></svg>
+          <p class="when">Samedi soir</p>
+          <h3>Passa, au Mas Désiré</h3>
+          <p>Nuit sous la tente au Mas Désiré, qui nous accueille. Passa est liée à Elne depuis longtemps&nbsp;: la légende attribue à Charlemagne la fondation du Monastir del Camp, où un évêque d’Elne installa des chanoines au XII<sup>e</sup>&nbsp;siècle.</p>
+        </li>
+        <li>
+          <svg aria-hidden="true"><use href="#fl"/></svg>
+          <p class="when">Dimanche</p>
+          <h3>Cathédrale d’Elne</h3>
+          <p>Elne est le berceau de la foi en Roussillon&nbsp;: les évêques y ont siégé du VI<sup>e</sup>&nbsp;siècle jusqu’en 1602, quand le siège passa à Perpignan. Nous y arrivons pour la messe du dimanche, dans la cathédrale Sainte-Eulalie-et-Sainte-Julie.</p>
+        </li>
+      </ol>
+    </div>
+    <p class="note">Une halte environ toutes les deux heures, avec de l’eau. Une formule plus courte pour les familles avec de jeunes enfants est à l’étude.</p>
+  </div>
+</section>
+
+<style>
+.prog{background:var(--deep);color:var(--cream)}
+.prog .ca{color:#f2bb6b}
+.prog .lede{opacity:.9;max-width:40em}
+.days{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px);margin-top:44px}
+@media (max-width:760px){.days{grid-template-columns:minmax(0,1fr)}}
+.day h3{font-size:clamp(30px,3.2vw,38px)}
+.day .leg{margin:6px 0 24px;opacity:.85}
+.steps{list-style:none;margin:0;padding:0 0 0 24px;border-left:1.5px solid rgba(246,237,220,.35)}
+.steps li{position:relative;padding-bottom:22px}
+.steps li::before{content:"";position:absolute;left:-31.25px;top:7px;width:13px;height:13px;border-radius:50%;background:var(--flame);box-shadow:0 0 0 4px var(--deep)}
+.steps .when{font:italic 600 21px/1.2 var(--serif);color:#f2bb6b;margin:0 0 2px}
+.steps p{margin:0}
+.vote{margin:4px 0 0;padding:14px 18px;border:1px solid rgba(246,237,220,.45);border-radius:14px;font-size:15.5px}
+</style>
+<section class="band prog" id="programme">
+  <div class="wrap">
+    <p class="ca" lang="ca">El programa</p>
+    <h2>Le programme</h2>
+    <p class="lede">Les horaires précis seront publiés à l’ouverture des inscriptions.</p>
+    <div class="days">
+      <article class="day">
+        <h3>Samedi 17 avril</h3>
+        <p class="leg">De Pézilla-la-Rivière à Passa</p>
+        <ol class="steps">
+          <li><p class="when">Matin</p><p>Accueil des pèlerins à Pézilla-la-Rivière, envoi et départ en chapitres.</p></li>
+          <li><p class="when">Journée</p><p>Marche, chapelet et chants. Haltes à l’ombre, avec de l’eau et un ravitaillement.</p></li>
+          <li><p class="when">Soir</p><p>Arrivée au Mas Désiré, installation du camp, dîner et veillée.</p></li>
+        </ol>
+      </article>
+      <article class="day">
+        <h3>Dimanche 18 avril</h3>
+        <p class="leg">De Passa à Elne</p>
+        <ol class="steps">
+          <li><p class="when">Matin</p><p>Petit-déjeuner, levée du camp et départ vers Elne à travers la plaine du Roussillon.</p></li>
+          <li><p class="when">Arrivée</p><p>Entrée dans la cathédrale Sainte-Eulalie-et-Sainte-Julie et messe du dimanche, qui clôt le pèlerinage.</p></li>
+        </ol>
+        <p class="vote">Ce dimanche 18 avril est aussi le premier tour de l’élection présidentielle&nbsp;: pensez à faire une procuration.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.chap .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);align-items:center}
+@media (max-width:860px){.chap .grid{grid-template-columns:minmax(0,1fr)}}
+.chap p{max-width:34em}
+.banners{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(10px,1.6vw,20px);align-items:start;--pole:var(--ink)}
+.banners li{text-align:center;font:600 17px/1.15 var(--serif)}
+.banners li:nth-child(even){margin-top:34px}
+.banners svg{display:block;width:100%;height:auto;aspect-ratio:100/192;margin-bottom:8px}
+@media (max-width:520px){.banners{grid-template-columns:repeat(3,minmax(0,1fr))}.banners li:nth-child(even){margin-top:0}.banners li:nth-child(3n+2){margin-top:30px}}
+</style>
+<section class="band chap" id="chapitres">
+  <div class="wrap grid">
+    <div>
+      <p class="ca" lang="ca">La fe</p>
+      <h2>Marcher en chapitre</h2>
+      <p>Comme à Chartres, on marche en chapitres d’une vingtaine de pèlerins, chacun avec son chef, son serre-file, sa bannière et ses chants. Les familles avec de jeunes enfants peuvent former leur propre chapitre.</p>
+      <p>Les bannières portent les saints du pays. On chante les <i lang="ca">goigs</i>, ces cantiques catalans à la Vierge et aux saints, et le Virolai de Montserrat.</p>
+      <p>Des prêtres accompagneront la marche pour les confessions. Chaque pèlerin recevra un livret avec le programme, les chants, une méditation pour chaque étape et les numéros utiles.</p>
+    </div>
+    <ul class="banners">
+      <li><svg aria-hidden="true"><use href="#ban"/></svg>Sainte Eulalie</li>
+      <li><svg aria-hidden="true"><use href="#ban"/></svg>Sainte Julie</li>
+      <li><svg aria-hidden="true"><use href="#ban"/></svg>Saint Galdric</li>
+      <li><svg aria-hidden="true"><use href="#ban"/></svg>Saint Ferréol</li>
+      <li><svg aria-hidden="true"><use href="#ban"/></svg>Saints Abdon et Sennen</li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.infos{border-top:1px solid var(--line)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 32px;margin-top:40px}
+@media (max-width:1000px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.facts{grid-template-columns:minmax(0,1fr)}}
+.facts article{border-top:1px solid var(--line);padding-top:16px}
+.facts h3{font-size:25px;margin-bottom:8px}
+.facts p{margin:0;font-size:16px}
+.kit{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2.2fr);gap:28px 48px;margin-top:64px;padding:clamp(24px,4vw,44px);border-radius:22px;background:light-dark(#f2ecdf,#11223d)}
+@media (max-width:900px){.kit{grid-template-columns:minmax(0,1fr)}}
+.kit h3,.rules h3{font-size:32px;margin-bottom:10px}
+.kit .mute{color:var(--mute);font-size:16px}
+.sac{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 28px}
+@media (max-width:700px){.sac{grid-template-columns:minmax(0,1fr)}}
+.sac h4{font:italic 600 21px/1.2 var(--serif);color:var(--rub);margin:0 0 4px}
+.sac label{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer;font-size:16px;line-height:1.3}
+.sac input{width:22px;height:22px;accent-color:var(--deep);flex:none;margin:0}
+.sac input:checked+span{text-decoration:line-through;color:var(--mute)}
+.reset{margin-top:6px;background:none;border:1.5px solid var(--mute);color:var(--ink);min-height:44px;padding:0 16px;border-radius:999px;font:500 15px var(--sans);cursor:pointer}
+.rules{margin-top:56px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2.2fr);gap:12px 48px}
+@media (max-width:900px){.rules{grid-template-columns:minmax(0,1fr)}}
+.rules ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 32px}
+@media (max-width:640px){.rules ul{grid-template-columns:minmax(0,1fr)}}
+.rules li{padding-left:22px;position:relative}
+.rules li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--flame)}
+.rules .mute{color:var(--mute);font-size:16px}
+</style>
+<section class="band infos" id="infos">
+  <div class="wrap">
+    <p class="ca" lang="ca">Informació pràctica</p>
+    <h2>Infos pratiques</h2>
+    <div class="facts">
+      <article><h3>Le rendez-vous</h3><p>Samedi matin, à Pézilla-la-Rivière. Le lieu et l’heure exacts seront envoyés aux inscrits.</p></article>
+      <article><h3>Les voitures</h3><p>Une solution est prévue pour que les conducteurs retrouvent leur voiture à la fin du pèlerinage. Les détails viendront avec le programme définitif.</p></article>
+      <article><h3>La nuit</h3><p>Bivouac au Mas Désiré, sur un terrain privé. Chacun apporte sa tente ou partage celle d’un proche. Aucun feu, et pas de cigarette dans la garrigue.</p></article>
+      <article><h3>Les enfants</h3><p>Ils sont les bienvenus. Chaque mineur marche sous la responsabilité d’un parent, ou d’un adulte désigné par écrit par ses parents.</p></article>
+      <article><h3>La forme</h3><p>Chacun s’assure de pouvoir marcher les distances prévues. Un véhicule balai suit la colonne et permet de s’arrêter à tout moment.</p></article>
+      <article><h3>La météo</h3><p>En cas d’orage, de vent violent ou de forte chaleur, le parcours peut être adapté ou raccourci.</p></article>
+      <article><h3>Les photos</h3><p>Des photos et des vidéos seront prises pour la communication de l’association. Si vous ne le souhaitez pas, signalez-le à l’inscription.</p></article>
+      <article><h3>L’assurance</h3><p>L’association est assurée en responsabilité civile. Une assurance individuelle accident personnelle est recommandée.</p></article>
+    </div>
+
+    <div class="kit">
+      <div>
+        <h3>Dans le sac</h3>
+        <p class="mute">Le transport des bagages jusqu’à Passa est en cours d’organisation&nbsp;: nous dirons avant le départ ce qui peut voyager en voiture. Cochez au fur et à mesure, la liste reste enregistrée sur cet appareil.</p>
+        <button class="reset" type="button" id="reset">Tout décocher</button>
+      </div>
+      <div class="sac">
+        <div>
+          <h4>Pour marcher</h4>
+          <label><input type="checkbox" id="sac-chaussures"><span>Chaussures de marche déjà portées</span></label>
+          <label><input type="checkbox" id="sac-chaussettes"><span>Chaussettes de rechange</span></label>
+          <label><input type="checkbox" id="sac-gourde"><span>Gourde d’au moins 1,5&nbsp;litre</span></label>
+          <label><input type="checkbox" id="sac-soleil"><span>Chapeau et crème solaire</span></label>
+          <label><input type="checkbox" id="sac-pluie"><span>Vêtement de pluie</span></label>
+          <label><input type="checkbox" id="sac-encas"><span>En-cas pour la route</span></label>
+        </div>
+        <div>
+          <h4>Pour la nuit</h4>
+          <label><input type="checkbox" id="sac-tente"><span>Tente</span></label>
+          <label><input type="checkbox" id="sac-duvet"><span>Sac de couchage et tapis de sol</span></label>
+          <label><input type="checkbox" id="sac-frontale"><span>Lampe frontale</span></label>
+          <label><input type="checkbox" id="sac-pull"><span>Pull ou polaire pour le soir</span></label>
+          <label><input type="checkbox" id="sac-toilette"><span>Affaires de toilette</span></label>
+        </div>
+        <div>
+          <h4>À ne pas oublier</h4>
+          <label><input type="checkbox" id="sac-chapelet"><span>Chapelet</span></label>
+          <label><input type="checkbox" id="sac-papiers"><span>Pièce d’identité et carte Vitale</span></label>
+          <label><input type="checkbox" id="sac-medicaments"><span>Médicaments personnels</span></label>
+          <label><input type="checkbox" id="sac-gamelle"><span>Gamelle, gobelet et couverts</span></label>
+        </div>
+      </div>
+    </div>
+
+    <div class="rules">
+      <div>
+        <h3>Le règlement en bref</h3>
+        <p class="mute">Le règlement complet est joint à l’inscription.</p>
+      </div>
+      <ul>
+        <li>Suivre les consignes des chefs de chapitre et des bénévoles.</li>
+        <li>Marcher groupés, sans quitter l’itinéraire.</li>
+        <li>Traverser les routes seulement aux points encadrés.</li>
+        <li>Signaler tout incident à un chef de chapitre.</li>
+        <li>Ne laisser aucun déchet derrière soi.</li>
+        <li>Accepter que le parcours change si la sécurité l’exige.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.insc{background:light-dark(#e9a64e,#dc973f);color:#1c1408}
+.insc .ca{color:#5b3a0d}
+.insc .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);align-items:start}
+@media (max-width:860px){.insc .grid{grid-template-columns:minmax(0,1fr)}}
+.seats{font:700 clamp(30px,3.4vw,40px)/1 var(--serif);font-variant-numeric:lining-nums;margin:0 0 20px}
+.seats b{display:block;font-size:clamp(88px,10vw,136px);line-height:.85;margin-bottom:4px}
+.insc .open{max-width:30em}
+.b-ink{background:#13294b;color:var(--cream)}.b-ink:hover{background:#0b1c38}
+.addr{margin:16px 0 0;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;font-weight:500}
+.copy{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid currentColor;background:transparent;color:inherit;font:500 15px var(--sans);cursor:pointer}
+.howto{list-style:none;margin:0;padding:0;counter-reset:s;display:grid;gap:24px}
+.howto li{counter-increment:s;display:grid;grid-template-columns:48px minmax(0,1fr);column-gap:18px}
+.howto li::before{content:counter(s);grid-row:span 2;width:46px;height:46px;border-radius:50%;border:1.5px solid #1c1408;display:grid;place-items:center;font:700 24px/1 var(--serif);font-variant-numeric:lining-nums}
+.howto li>*{grid-column:2}
+.howto h3{font-size:27px;margin:6px 0 4px}
+.howto p{margin:0}
+</style>
+<section class="band insc" id="inscriptions">
+  <div class="wrap grid">
+    <div>
+      <p class="ca" lang="ca">Inscripcions</p>
+      <h2>Inscriptions</h2>
+      <p class="seats"><b>150</b> places</p>
+      <p class="open">Les inscriptions ouvriront fin janvier 2027, en ligne. Écrivez-nous et nous vous préviendrons dès l’ouverture.</p>
+      <a class="btn b-ink" href="mailto:portemlaflama@gmail.com?subject=Pr%C3%A9venez-moi%20de%20l%27ouverture%20des%20inscriptions">Être prévenu de l’ouverture</a>
+      <p class="addr"><span>portemlaflama@gmail.com</span><button class="copy" type="button" data-copy="portemlaflama@gmail.com">Copier l’adresse</button></p>
+    </div>
+    <ol class="howto">
+      <li><h3>En ligne</h3><p>L’inscription se fait sur HelloAsso, la plateforme de paiement des associations.</p></li>
+      <li><h3>Les documents des mineurs</h3><p>Une autorisation parentale et une fiche sanitaire pour chaque mineur.</p></li>
+      <li><h3>La participation aux frais</h3><p>Son montant sera annoncé à l’ouverture. La place est confirmée une fois la participation réglée.</p></li>
+      <li><h3>La clôture</h3><p>Vers le 5 avril, ou plus tôt si les 150 places sont prises. Les chapitres sont formés ensuite.</p></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.bene .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,96px);align-items:center}
+@media (max-width:860px){.bene .grid{grid-template-columns:minmax(0,1fr)}}
+.bene p{max-width:34em}
+.b-deep{background:var(--deep);color:var(--cream)}.b-deep:hover{filter:brightness(1.12)}
+.roles{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.roles li{display:flex;align-items:center;gap:14px;padding:14px 4px;border-bottom:1px solid var(--line);font:600 24px/1.2 var(--serif);font-variant-numeric:lining-nums}
+.roles svg{width:15px;height:20px;fill:var(--flame);flex:none}
+</style>
+<section class="band bene" id="benevoles">
+  <div class="wrap grid">
+    <div>
+      <p class="ca" lang="ca">Voluntaris</p>
+      <h2>Rejoindre l’équipe</h2>
+      <p>Faire marcher 150 pèlerins en sécurité demande du monde, avant et pendant le week-end. Si vous voulez aider, écrivez-nous en disant ce qui vous tente.</p>
+      <a class="btn b-deep" href="mailto:portemlaflama@gmail.com?subject=B%C3%A9n%C3%A9vole%20pour%20Portem%20la%20Flama">Proposer son aide</a>
+    </div>
+    <ul class="roles">
+      <li><svg aria-hidden="true"><use href="#fl"/></svg>Chef de chapitre</li>
+      <li><svg aria-hidden="true"><use href="#fl"/></svg>Serre-file</li>
+      <li><svg aria-hidden="true"><use href="#fl"/></svg>Secouriste titulaire du PSC1</li>
+      <li><svg aria-hidden="true"><use href="#fl"/></svg>Chauffeur pour les navettes</li>
+      <li><svg aria-hidden="true"><use href="#fl"/></svg>Intendance et logistique</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<style>
+.foot{background:light-dark(#0a1830,#060f1e);color:var(--cream);padding:clamp(48px,6vw,80px) max(5vw,16px) 28px}
+.foot .grid{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr));gap:32px 48px}
+@media (max-width:760px){.foot .grid{grid-template-columns:minmax(0,1fr)}}
+.foot .brand{font-size:30px;margin-bottom:12px}
+.foot .brand svg{width:20px;height:27px}
+.foot h3{font-size:23px;margin-bottom:8px;color:#f2bb6b}
+.foot p{font-size:16px;opacity:.9}
+.foot a{color:var(--cream)}
+.legal{margin-top:36px;padding-top:12px;border-top:1px solid rgba(246,237,220,.2);font-size:14.5px}
+.legal summary{cursor:pointer;padding:12px 0;font-weight:500}
+.legal dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 20px;margin:6px 0 16px;max-width:840px}
+@media (max-width:600px){.legal dl{grid-template-columns:minmax(0,1fr);gap:2px}.legal dd{margin-bottom:10px}}
+.legal dt{font-weight:600}.legal dd{margin:0;opacity:.88}
+</style>
+<footer class="foot">
+  <div class="wrap grid">
+    <div>
+      <a class="brand" href="#haut"><svg aria-hidden="true"><use href="#fl"/></svg><span>Portem la Flama</span></a>
+      <p>Pèlerinage catholique en Pays catalan, de Pézilla-la-Rivière à la cathédrale d’Elne.</p>
+      <p>Avec l’accord de l’évêque de Perpignan-Elne.</p>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <p><a href="mailto:portemlaflama@gmail.com">portemlaflama@gmail.com</a><br><a href="tel:+33652610896">06 52 61 08 96</a></p>
+    </div>
+    <div>
+      <h3>L’association</h3>
+      <p>Portem la Flama, association loi 1901<br>RNA W662015556<br>2 rue des Ménestrels, 66100 Perpignan</p>
+    </div>
+  </div>
+  <div class="wrap legal">
+    <details>
+      <summary>Mentions légales</summary>
+      <dl>
+        <dt>Éditeur</dt><dd>Association Portem la Flama, loi 1901, RNA W662015556, 2 rue des Ménestrels, 66100 Perpignan. Contact&nbsp;: portemlaflama@gmail.com.</dd>
+        <dt>Directeur de la publication</dt><dd>Sébastien Vergès, président de l’association.</dd>
+        <dt>Hébergement</dt><dd>GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</dd>
+        <dt>Données personnelles</dt><dd>Ce site ne dépose pas de cookie et ne collecte aucune donnée personnelle. La liste «&nbsp;Dans le sac&nbsp;» reste enregistrée dans votre navigateur. Les inscriptions se font sur HelloAsso, qui a sa propre politique de confidentialité.</dd>
+        <dt>Crédits</dt><dd>À compléter&nbsp;: auteurs des photographies et de l’illustration.</dd>
+      </dl>
+    </details>
+  </div>
+</footer>
+
+<script>
+{
+  const K = 'plf-sac';
+  let s = {};
+  try { s = JSON.parse(localStorage.getItem(K) || '{}') || {}; } catch (e) { s = {}; }
+  const boxes = [...document.querySelectorAll('.sac input')];
+  for (const c of boxes) {
+    c.checked = !!s[c.id];
+    c.addEventListener('change', () => {
+      s[c.id] = c.checked;
+      try { localStorage.setItem(K, JSON.stringify(s)); } catch (e) {}
+    });
+  }
+  const reset = document.getElementById('reset');
+  if (reset) reset.addEventListener('click', () => {
+    s = {};
+    for (const c of boxes) c.checked = false;
+    try { localStorage.removeItem(K); } catch (e) {}
+  });
+  for (const b of document.querySelectorAll('[data-copy]')) {
+    const label = b.textContent;
+    b.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = 'Adresse copiée'; }
+      catch (e) { b.textContent = 'Copie impossible ici'; }
+      setTimeout(() => { b.textContent = label; }, 2400);
+    });
+  }
+}
+</script>
+</body>
+</html>
