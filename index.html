@@ -11,7 +11,8 @@
 <meta property="og:description" content="Deux jours à pied en Roussillon, les 17 et 18 avril 2027.">
 <meta property="og:image" content="https://portem-la-flama.fr/img/partage.jpg">
 <meta property="og:url" content="https://portem-la-flama.fr/">
-<meta name="theme-color" content="#01366f">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#01366f">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#01273f">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -19,11 +20,12 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1729);--ink:light-dark(#1d2940,#ece4d3);--mute:light-dark(#596377,#aaa497);--line:light-dark(#e6e2da,#24334d);--link:light-dark(#0b4a91,#a9cbf0);--btn:light-dark(#0b4a91,#dce9f8);--btn-ink:light-dark(#fff,#0c1729);--cream:#f6eddc;--sky:linear-gradient(#01366f,#02498a 37%,#1662a9 74%,#2f7cc1);--seam:#2f7cc1;--hero:url(img/elne-jour.jpg);--hero-pos:22% 4%;--serif:"EB Garamond",Garamond,Georgia,serif;--sc:"Cormorant SC","EB Garamond",Garamond,serif}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1729);--ink:light-dark(#1d2940,#ece4d3);--mute:light-dark(#596377,#aaa497);--line:light-dark(#e6e2da,#24334d);--link:light-dark(#0b4a91,#a9cbf0);--btn:light-dark(#0b4a91,#dce9f8);--btn-ink:light-dark(#fff,#0c1729);--cream:#f6eddc;--top:#01366f;--sky:linear-gradient(#01366f,#02498a 37%,#1662a9 74%,#2f7cc1);--seam:#2f7cc1;--hero:url(img/elne-jour.jpg);--hero-pos:22% 4%;--serif:"EB Garamond",Garamond,Georgia,serif;--sc:"Cormorant SC","EB Garamond",Garamond,serif}
 :root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark;--sky:linear-gradient(#01273f,#1b3b50 35%,#586069 70%,#8d7870);--seam:#8d7870;--hero:url(img/elne-soir.jpg);--hero-pos:22% 24%}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--sky:linear-gradient(#01273f,#1b3b50 35%,#586069 70%,#8d7870);--seam:#8d7870;--hero:url(img/elne-soir.jpg);--hero-pos:22% 24%}}
+:root[data-theme=dark]{color-scheme:dark;--top:#01273f;--sky:linear-gradient(#01273f,#1b3b50 35%,#586069 70%,#8d7870);--seam:#8d7870;--hero:url(img/elne-soir.jpg);--hero-pos:22% 24%}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--top:#01273f;--sky:linear-gradient(#01273f,#1b3b50 35%,#586069 70%,#8d7870);--seam:#8d7870;--hero:url(img/elne-soir.jpg);--hero-pos:22% 24%}}
 *{box-sizing:border-box;min-width:0}
+html{background:var(--top)}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 19.5px/1.65 var(--serif);font-variant-numeric:lining-nums;overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,h3{margin:0;font-weight:600;line-height:1.1}
 p{margin:0 0 1em}a{color:var(--link);text-underline-offset:3px}img{max-width:100%;display:block}
@@ -139,7 +141,7 @@ main h3{font-size:24px;margin:1.5em 0 .1em}
 </main>
 
 <style>
-.foot{background:#0b1f3d;color:var(--cream);padding:48px max(5vw,16px) 28px;font-size:17px}
+.foot{background:var(--top);color:var(--cream);padding:48px max(5vw,16px) 28px;font-size:17px}
 .foot .in{max-width:41rem;margin:0 auto}
 .foot .brand{font-size:28px;min-height:0;margin-bottom:14px}
 .foot p{margin:0 0 .8em}
